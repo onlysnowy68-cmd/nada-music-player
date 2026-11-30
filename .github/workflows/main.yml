@@ -36,9 +36,8 @@ jobs:
       - name: Install Capacitor & Android platform
         run: |
           npm install --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
-          if [ ! -f capacitor.config.json ] && [ ! -f capacitor.config.ts ]; then
-            npx cap init "NADA" "com.nada.musicplayer" --web-dir dist
-          fi
+          rm -f capacitor.config.ts
+          printf '{\n  "appId": "com.nada.musicplayer",\n  "appName": "NADA",\n  "webDir": "dist"\n}\n' > capacitor.config.json
           if [ ! -d android ]; then
             npx cap add android
           fi
