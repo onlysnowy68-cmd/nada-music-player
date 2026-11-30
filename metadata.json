@@ -1,0 +1,6 @@
+{
+  "name": "Nada — Pemutar Musik Studio",
+  "description": "Aplikasi pemutar musik web dengan visualizer frekuensi real-time, equalizer 5-band, manajemen playlist, dan dukungan file audio lokal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
