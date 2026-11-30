@@ -28,14 +28,14 @@ jobs:
           java-version: '21'
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build web assets (dist/)
         run: npm run build
 
       - name: Install Capacitor & Android platform
         run: |
-          npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          npm install --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
           if [ ! -f capacitor.config.json ] && [ ! -f capacitor.config.ts ]; then
             npx cap init "NADA" "com.nada.musicplayer" --web-dir dist
           fi
